@@ -1,4 +1,4 @@
-![1](https://library.kissclipart.com/20180904/gpe/kissclipart-client-computer-clipart-client-computer-monitors-c-da002a69ebff2e3c.jpg)
+![1](https://www.wpclipart.com/dl.php?img=/computer/PCs/thin_client.png)
 
 Il dispositivo **CLIENT**, che può essere un semplice computer, invia una richiesta a un _SERVER_ di cui conosce l' indirizzo IP e il numero di porta del servizio desiderato e dal quale si aspetta di ricevere una risposta.
 
