@@ -7,7 +7,9 @@ Per la realizzazione di architetture _client-server_ è possibile scegliere tra 
 
 ***
 
+
 ![2](https://www.aiutocomputerhelp.it/wp-content/uploads/protocollo-UDP.png)
+
 Il protocollo **UDP** è un protocollo orientato allo scambio di messaggi denominati _datagram_. Questo protocollo è considerabile non affidabile, in quanto non vengono garantiti le ricezione dei _datagram_.
 
 Questo protocollo, inoltre, è considerato molto efficiente se utilizzato in quelle condizioni in cui ci si può permettere la perdita di dati. Questo fattore consente di gestire con relativa semplicità la comunicazione tra molteplici dispositivi.
