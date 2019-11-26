@@ -19,7 +19,7 @@ Per la realizazzione di una connessione client-server UDP ho bisogno di:
 Il client ha il compito di spedire un datagram al server.
 Bisogna creare una 2 classi:
 
-1)**IL MAIN**
+1) **IL MAIN**
 
 
     public static void main(String[] args) throws SocketException, IOException {
