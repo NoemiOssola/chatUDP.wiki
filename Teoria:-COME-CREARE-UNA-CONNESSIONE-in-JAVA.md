@@ -53,7 +53,7 @@ ublic class UDPClientSocket {
         socket.close(); //CHIUDURA SOCKET
     }
     
-    //METODO PER LA RICEZIOME
+    //METODO PER LA RICEZIONE
     public String sendAndRecive(String request, String host, int port) throws UnknownHostException, IOException { 
         byte[] buffer; //CREAZIONE DI UN BUFFER
         DatagramPacket datagram; //CREAZIONE DATAGRAM
