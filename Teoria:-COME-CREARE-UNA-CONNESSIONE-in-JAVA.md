@@ -82,7 +82,7 @@ ublic class UDPClientSocket {
 Il server ha il compito di ricevere un datagram dal client.
 Bisogna creare una 2 classi:
 
-1)** IL MAIN**
+1) **IL MAIN**
 
   public static void main(String[] args) throws IOException, InterruptedException {
         
