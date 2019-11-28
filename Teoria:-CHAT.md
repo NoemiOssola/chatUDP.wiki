@@ -46,21 +46,45 @@ Nell' interfaccia grafica ho utilizzato il JOptionPane.
 **Modificare il Client per dare una interfaccia grafica all'utente**
 
 Per realizzare questo punto ho creto un interfaccia grafica molto semplice quanto efficace. Per farlo ho importato
- 
-import java.awt.GridLayout;
-import java.awt.event.*;
-import javax.swing.*;
+###  
+###  import java.awt.GridLayout;
+
+### import java.awt.event.*;
+
+###  import javax.swing.*;
+
+
+
+
+_La mia interfaccia grafica_
 
 ![2](https://raw.githubusercontent.com/NoemiOssola/chatUDP/master/2.PNG)
 
+
+_Inserimento user name_
+
 ![3](https://raw.githubusercontent.com/NoemiOssola/chatUDP/master/3.PNG)
+
 
 ![4](https://raw.githubusercontent.com/NoemiOssola/chatUDP/master/4.PNG)
 
+
+_Inserimento messaggio_
+
 ![5](https://raw.githubusercontent.com/NoemiOssola/chatUDP/master/5.PNG)
+
+_Invio Messaggio_
 
 ![6](https://raw.githubusercontent.com/NoemiOssola/chatUDP/master/6.PNG)
 
+_Risultato finale_
+
 ![7](https://raw.githubusercontent.com/NoemiOssola/chatUDP/master/7.PNG)
 
+
+***
+
+**Modificare il Server per inviare gli utlimi 10 messaggi della CHAT e quindi la lista degli utenti collegati alla chat quando un nuovo utente si collega per la prima volta**
+
+Per realizzare questo punto ho salvato i client all' interno di un HashMap la lista degli utenti e ho salvato gli ultimi 10 messaggi arrivati.
 
