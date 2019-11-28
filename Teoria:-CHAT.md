@@ -21,3 +21,24 @@ L' esercizio richiedeva i seguenti 3 punti:
 
    3. Modificare il Server per inviare gli utlimi 10 messaggi della CHAT e quindi la lista degli utenti collegati alla chat quando un nuovo utente si collega per la prima volta
 
+
+***
+
+**Modificare Client per richiedre all'utente un "user name" affinche' possa essere inviato al server insieme ai messaggi**
+
+Per realizzare il primo punto ho:
+
+1)Richiesto l' user name dell' utente. 
+
+  System.out.println("Inserisci il tuo user name : ");
+        Scanner sc = new Scanner(System.in);
+        String nome = sc.nextLine();
+
+Nell' interfaccia grafica ho utilizzato il JOptionPane.
+
+
+
+
+
+
+
