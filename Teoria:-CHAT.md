@@ -88,3 +88,5 @@ _Risultato finale_
 
 Per realizzare questo punto ho salvato i client all' interno di un HashMap la lista degli utenti e ho salvato gli ultimi 10 messaggi arrivati.
 
+
+![8](https://raw.githubusercontent.com/NoemiOssola/chatUDP/master/8.PNG)
