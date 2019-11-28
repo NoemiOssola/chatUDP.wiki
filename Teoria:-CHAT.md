@@ -26,9 +26,7 @@ L' esercizio richiedeva i seguenti 3 punti:
 
 **Modificare Client per richiedre all'utente un "user name" affinche' possa essere inviato al server insieme ai messaggi**
 
-Per realizzare il primo punto ho:
-
-Richiesto l' user name dell' utente e gestito il tutto nella classe Client, memorizzando il nome e inviandolo al server.
+Per realizzare il primo punto ho richiesto l' user name dell' utente e gestito il tutto nella classe Client, memorizzando il nome e inviandolo al server.
 
   System.out.println("Inserisci il tuo user name : ");
         Scanner sc = new Scanner(System.in);
