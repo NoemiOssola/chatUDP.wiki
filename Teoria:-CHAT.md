@@ -28,17 +28,39 @@ L' esercizio richiedeva i seguenti 3 punti:
 
 Per realizzare il primo punto ho:
 
-1)Richiesto l' user name dell' utente. 
+Richiesto l' user name dell' utente e gestito il tutto nella classe Client, memorizzando il nome e inviandolo al server.
 
   System.out.println("Inserisci il tuo user name : ");
         Scanner sc = new Scanner(System.in);
         String nome = sc.nextLine();
 
+
 Nell' interfaccia grafica ho utilizzato il JOptionPane.
 
+![1](https://raw.githubusercontent.com/NoemiOssola/chatUDP/master/1.PNG)
 
 
 
+***
 
+**Modificare il Client per dare una interfaccia grafica all'utente**
+
+Per realizzare questo punto ho creto un interfaccia grafica molto semplice quanto efficace. Per farlo ho importato
+ 
+import java.awt.GridLayout;
+import java.awt.event.*;
+import javax.swing.*;
+
+![2](https://raw.githubusercontent.com/NoemiOssola/chatUDP/master/2.PNG)
+
+![3](https://raw.githubusercontent.com/NoemiOssola/chatUDP/master/3.PNG)
+
+![4](https://raw.githubusercontent.com/NoemiOssola/chatUDP/master/4.PNG)
+
+![5](https://raw.githubusercontent.com/NoemiOssola/chatUDP/master/5.PNG)
+
+![6](https://raw.githubusercontent.com/NoemiOssola/chatUDP/master/6.PNG)
+
+![7](https://raw.githubusercontent.com/NoemiOssola/chatUDP/master/7.PNG)
 
 
